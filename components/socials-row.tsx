@@ -6,6 +6,7 @@ const socials = [
   { label: "x", href: "https://x.com/ericzxchen" },
   { label: "linkedin", href: "https://www.linkedin.com/in/eric356/" },
   { label: "github", href: "https://github.com/ericchen356" },
+  { label: "cal", href: "https://cal.com/ericchen" },
 ]
 
 interface SocialsRowProps {

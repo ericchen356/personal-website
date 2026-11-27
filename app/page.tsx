@@ -175,14 +175,32 @@ export default function AboutPage() {
         <li className="flex items-baseline gap-2 my-1">
           <span className="text-foreground/40">•</span>
           <span>
-            {"i view myself as extremely ambitious, curious, and self-directed."}
+            {"i view myself as extremely ambitious, curious, and self-directed"}
           </span>
         </li>
+
+        <ul className="pl-5 mt-1">
+          <li className="flex items-baseline gap-2 my-1">
+            <span className="text-foreground/40">•</span>
+            <span>
+              {"with neuroplasticity on my side, there's no better time to learn and to develop better "}
+
+              <a
+                href="https://www.seangoedecke.com/taste/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[1px] decoration-foreground/30 underline-offset-4 hover:decoration-foreground/60 hover:text-foreground transition-colors"
+              >
+                taste
+              </a>
+            </span>
+          </li>
+        </ul>
 
         <li className="flex items-baseline gap-2 my-1">
           <span className="text-foreground/40">•</span>
           <span>
-            {"broadly interested in ai alignment, the purpose of humans in the future of computing, reconstruction analysis of "}
+            {"broadly interested in ai alignment, ml, inference, and "}
 
             <a
               href="https://en.wikipedia.org/wiki/Speedcubing"
@@ -193,16 +211,10 @@ export default function AboutPage() {
               speedcubing
             </a>
 
-            {" solves, and meeting new ambitious people who challenge how i see myself."}
+            {" (4.60s pb!)"}
           </span>
         </li>
-      
-        <li className="flex items-baseline gap-2 my-1">
-          <span className="text-foreground/40">•</span>
-          <span>
-            {"i enjoy speedcubing (4.60s pb!), taking walks, exploring new cities, and meeting new people!"}
-          </span>
-        </li>
+
 
         <li className="flex items-baseline gap-2 my-1">
           <span className="text-foreground/40">•</span>
