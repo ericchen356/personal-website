@@ -1,34 +1,20 @@
 import Image from "next/image"
 
-type HighlightColor = "yellow" | "pink" | "blue" | "green" | "purple" | "orange" | "red"
-
 interface HighlightLinkProps {
   text: string
   href?: string
-  color: HighlightColor
   icon?: string
   iconClassName?: string
-}
-
-const colorClasses: Record<HighlightColor, string> = {
-  yellow: "bg-yellow-200/70",
-  pink: "bg-pink-200/70",
-  blue: "bg-blue-200/70",
-  green: "bg-green-200/70",
-  purple: "bg-purple-200/70",
-  orange: "bg-orange-200/70",
-  red: "bg-red-200/70",
 }
 
 export function HighlightLink({
   text,
   href,
-  color,
   icon,
   iconClassName = "",
 }: HighlightLinkProps) {
   const content = (
-    <span className={`${colorClasses[color]} px-1.5 py-0.5 whitespace-nowrap`}>
+    <span className="whitespace-nowrap underline decoration-[1px] decoration-foreground/30 underline-offset-4 hover:decoration-foreground/60 hover:text-foreground transition-colors">
       {icon && (
         <Image
           src={icon}
@@ -44,12 +30,7 @@ export function HighlightLink({
 
   if (href) {
     return (
-      <a
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="hover:opacity-80 transition-opacity"
-      >
+      <a href={href} target="_blank" rel="noopener noreferrer">
         {content}
       </a>
     )
